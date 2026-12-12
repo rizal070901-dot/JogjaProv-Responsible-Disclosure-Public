@@ -1,0 +1,12 @@
+Redacted static inspection indicators
+
+PRESENT: PEM_BEGIN_MARKER
+PRESENT: PEM_END_MARKER
+PRESENT: JWT_RS256
+PRESENT: GOOGLE_OAUTH
+PRESENT: ANALYTICS_READONLY
+PRESENT: ANALYTICS_DATA_API
+
+No private-key value, token, service-account identifier, or raw JavaScript content is included.
+
+Limitation: static indicators do not prove that the key is active, that a token can be issued, or that data is accessible.
