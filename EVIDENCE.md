@@ -21,3 +21,12 @@ Screenshots and detailed response captures are retained separately for private s
 - Determine the service account's effective IAM roles and resource-level access.
 - Review Cloud Audit Logs and Analytics activity for anomalous use.
 - Confirm credential rotation and removal from all frontend build artifacts and caches.
+
+## Published sanitized screenshots
+
+- [E01 — Public JavaScript Asset](evidence/E01_Public_JavaScript_Asset.png)
+- [E02 — Google OAuth Flow](evidence/E02_Google_OAuth_Flow.png)
+- [E03 — SHA-256 Verification](evidence/E03_SHA256_Verification.png)
+- [E06 — HTTP Headers](evidence/E06_HTTP_Headers.txt)
+- [E07 — SHA-256 Text](evidence/E07_SHA256_Verification.txt)
+- [E08 — Redacted Static Indicators](evidence/E08_Redacted_Indicators.txt)
