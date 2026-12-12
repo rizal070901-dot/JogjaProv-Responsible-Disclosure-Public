@@ -30,3 +30,6 @@ Screenshots and detailed response captures are retained separately for private s
 - [E06 — HTTP Headers](evidence/E06_HTTP_Headers.txt)
 - [E07 — SHA-256 Text](evidence/E07_SHA256_Verification.txt)
 - [E08 — Redacted Static Indicators](evidence/E08_Redacted_Indicators.txt)
+
+- [E04 — Evidence Manifest](evidence/E04_Evidence_Manifest.md)
+- [E05 — Safe Reproduction](evidence/E05_Safe_Reproduction.md)
