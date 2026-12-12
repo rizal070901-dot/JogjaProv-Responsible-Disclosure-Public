@@ -1,0 +1,10 @@
+HTTP response metadata recorded for the public JavaScript asset
+
+HTTP status: HTTP/1.1 200 OK
+Content-Type: application/javascript
+Content-Length: 14938
+Last-Modified: Fri, 27 Nov 2026 08:35:34 GMT
+Server: nginx/1.31.2
+Date: Sat, 12 Dec 2026 16:31:15 GMT
+
+Interpretation: these headers establish that the JavaScript asset was served publicly at the time of capture. They do not establish that the embedded key is active, that OAuth token issuance succeeds, or that Analytics data was accessed.
