@@ -1,0 +1,5 @@
+SHA-256 verification for the inspected JavaScript sample
+
+SHA-256: 23b4765e8cc1bb2c9bffada37a3219b219693ad67c1f0c5038c8a6df0ee2c3af
+
+This digest identifies the inspected sample. It does not establish credential validity or exploitability.
